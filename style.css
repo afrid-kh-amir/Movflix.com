@@ -1,0 +1,742 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+#bg{
+    height: 80%;
+    width: 100%;
+    background-image: url(background.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 60px;
+}
+
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+}
+
+#navlogo{
+    height: 60px;
+    width: 150px;
+}
+
+#logo{
+    background-image: url("logo.png");
+    background-size: cover;
+    height: 58px;
+    width: 100%;;
+}
+
+#logo{
+    border: 1.5px solid transparent;
+}
+
+#logo:hover {
+    border: 1.5px solid white;
+}
+
+#netflix-select {
+  position: absolute;
+  left: 200px;
+  top: 15px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  min-width: 140px;
+}
+
+#netflix-select select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  padding: 8px 32px 8px 12px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  
+  box-shadow: none;
+  border-radius: 0;
+  min-height: 20px;
+}
+
+#netflix-select:after {
+  content: '';
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 8px;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23ffffff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  pointer-events: none; 
+  transition: opacity 0.2s ease;
+}
+
+#netflix-select:hover select {
+  background: black;
+}
+
+#netflix-select select:focus {
+  background: black;
+}
+
+#sign{
+    position: absolute;
+    right: 50px;
+    top: 18px;
+    background-color: rgb(186, 0, 0);
+    background-size: contain;
+    border-radius: 5px;
+    height: 25px;
+    width: 75px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    font-size: small;
+    border: 1.5px solid transparent;
+}
+
+#sign:hover{
+    border: 1.5px solid white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+#pp{
+    position: absolute;
+    left: 760px;
+    top: 300px;
+    font-size: larger;
+}
+#search{
+    display: flex;
+    background-color: red;
+    width: 350px;
+    height: 35px;
+    justify-content: space-evenly;
+    border-radius: 5px;
+    position: absolute;
+    left: 30px;
+    bottom: 10px;
+}
+#input{
+    width: 100%;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+#icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#icon:hover{
+    background-color: red;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    transform: scale(1.1);
+}
+#secondpage{
+    position: absolute;
+    top: 640px;
+    height: 1200px;
+    width: 100%;
+    background-color: black;
+}
+
+h2{
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#bar{
+    height: 30px;
+    width: 2px;
+    background-color: red;
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    display: flex;
+    border-radius: 5px;
+}
+
+#box1 {
+    height: 200px;
+    width: 135px;
+    background-image: url("Aquaman and the Lost Kingdom.jpg");
+    background-size: cover;
+    position: absolute; 
+    top: 100px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1;
+}
+#box1:hover {
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box2{
+    height: 200px;
+    width: 135px;
+    background-image: url(Barbie.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 135px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box2:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box3{
+    height: 200px;
+    width: 135px;
+    background-image: url(Civil\ War.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 270px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box3:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box4{
+    height: 200px;
+    width: 135px;
+    background-image: url(Deadpool\ &\ Wolverine.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 405px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box4:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box5{
+    height: 200px;
+    width: 135px;
+    background-image: url(Dune\ Part\ Two\ poster.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 540px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box5:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box6{
+    height: 200px;
+    width: 135px;
+    background-image: url(Extraction\ 2.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 675px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box6:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box7{
+    height: 200px;
+    width: 135px;
+    background-image: url(Fast\ X.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 810px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box7:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box8{
+    height: 200px;
+    width: 135px;
+    background-image: url(Godzilla\ x\ Kong\ The\ New\ Empire.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 945px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box8:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box9{
+    height: 200px;
+    width: 135px;
+    background-image: url(John\ Wick\ Chapter\ 4.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 1080px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box9:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box10{
+    height: 200px;
+    width: 135px;
+    background-image: url(Kingdom\ of\ the\ Planet\ of\ the\ Apes.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 1215px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box10:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#movie{
+    position: absolute;
+    left: 275px;
+}
+#border{
+    width: 100%;
+    background-color: gray;
+    height: 1px;
+    position: absolute;
+    top: 350px;
+}
+#lates{
+    position: absolute;
+    top: 380px;
+    width: 200px;
+}
+#bar2{
+    height: 30px;
+    width: 2px;
+    background-color: red;
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    display: flex;
+    border-radius: 5px;
+}
+
+#box11{
+    height: 200px;
+    width: 135px;
+    background-image: url(Kung\ Fu\ Panda\ 4.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 1215px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box11:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box12{
+    height: 200px;
+    width: 135px;
+    background-image: url(Mission\ Impossible\ \ Dead\ Reckoning\ Part\ One.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box12:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box13{
+    height: 200px;
+    width: 135px;
+    background-image: url(Napoleon.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 135px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box13:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box14{
+    height: 200px;
+    width: 135px;
+    background-image: url(Oppenheimer.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 270px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box14:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box15{
+    height: 200px;
+    width: 135px;
+    background-image: url(Spider\ Man\ Across\ the\ Spider\ Verse.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 405px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box15:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box16{
+    height: 200px;
+    width: 135px;
+    background-image: url(The\ Batman.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 540px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box16:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box17{
+    height: 200px;
+    width: 135px;
+    background-image: url(The\ Beekeeper.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 675px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box17:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box18{
+    height: 200px;
+    width: 135px;
+    background-image: url(The\ Fall\ Guy.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 810px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box18:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box19{
+    height: 200px;
+    width: 135px;
+    background-image: url(The\ Marvels.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 945px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box19:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box20{
+    height: 200px;
+    width: 135px;
+    background-image: url(Wonka.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 100px;
+    left: 1080px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box20:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box21{
+    height: 200px;
+    width: 135px;
+    background-image: url(Transformers\ Rise\ of\ the\ Beasts.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 1215px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box21:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box22{
+    height: 200px;
+    width: 135px;
+    background-image: url(Inside\ Out\ 2.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box22:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box23{
+    height: 200px;
+    width: 135px;
+    background-image: url(Furiosa\ A\ Mad\ Max\ Saga.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 135px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box23:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box24{
+    height: 200px;
+    width: 135px;
+    background-image: url(A\ Quiet\ Place\ Day\ One.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 270px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box24:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box25{
+    height: 200px;
+    width: 135px;
+    background-image: url(Anyone\ But\ You.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 405px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box25:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box26{
+    height: 200px;
+    width: 135px;
+    background-image: url(The\ Hunger\ Games\ The\ Ballad\ of\ Songbirds\ &\ Snakes.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 540px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box26:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box27{
+    height: 200px;
+    width: 135px;
+    background-image: url(Poor\ Things.png);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 675px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box27:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box28{
+    height: 200px;
+    width: 135px;
+    background-image: url(Monkey\ Man.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 810px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box28:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box29{
+    height: 200px;
+    width: 135px;
+    background-image: url(moneyheist.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 945px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box29:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#box30{
+    height: 200px;
+    width: 135px;
+    background-image: url(No\ Hard\ Feelings.jpg);
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 1080px;
+    transition: all 0.3s ease-in-out; 
+    z-index: 1
+}
+#box30:hover{
+    transform: scale(1.1);
+    z-index: 100; 
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+}
+#movie2{
+    position: absolute;
+    left: 275px;
+}
+#foot{
+    height: 200px;
+    width: 100%;
+    position: absolute;
+    top: 1700px;
+    background-color: rgb(186, 0, 0);
+}
+#foot{
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a{
+   display: block;
+   margin-top: 10px;
+   font-size: 0.85rem;
+   color: rgb(203, 203, 203);
+   text-decoration:underline
+}
